@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulación a ciegas — Murcia 2024_0144</title>
+<meta name="description" content="Simulación de licitadores sintéticos sobre el pliego 2024_0144 del Ayuntamiento de Murcia (serie HARDMAN).">
+<style>:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5a55;--line:#ddd8cf;--accent:#8a3b12;--box:#f1ede5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1917;--fg:#ece9e3;--muted:#a8a39a;--line:#3a3733;--accent:#e39a6b;--box:#25231f}}
+:root[data-theme="dark"]{--bg:#1a1917;--fg:#ece9e3;--muted:#a8a39a;--line:#3a3733;--accent:#e39a6b;--box:#25231f}
+html{background:var(--bg)}body{background:var(--bg);color:var(--fg);font:17px/1.6 Georgia,"Times New Roman",serif;max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1,h2,h3{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.25}h1{font-size:1.6rem}h2{font-size:1.3rem;margin-top:2.2rem;border-bottom:1px solid var(--line);padding-bottom:.3rem}h3{font-size:1.08rem}
+a{color:var(--accent)}.intro{background:var(--box);border-left:4px solid var(--accent);padding:4px 18px;margin:0 0 28px;font-size:.95rem}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font:14px/1.45 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;margin:12px 0}th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--box)}
+code{font-size:.9em}hr{border:0;border-top:1px solid var(--line);margin:2rem 0}footer{color:var(--muted);font-size:.85rem;margin-top:48px}
+</style></head><body>
+<div class="intro">
+<p><strong>Material de la serie HARDMAN</strong> (Substack de Juan
+Carlos Melián), entrega 3: <em>El pliego de Murcia tenía un hermano
+mayor</em>.</p>
+<p>Esta es la simulación completa tal como la devolvió una instancia de
+Claude (Anthropic) que solo recibió el pliego de cláusulas
+administrativas y el de prescripciones técnicas del expediente 2024_0144
+del Ayuntamiento de Murcia, con fecha simulada de 2 de diciembre de 2024
+y sin acceso a internet ni al resultado de la licitación. Se publica sin
+editar, con sus aciertos, su fallo y sus errores de lectura. Es una
+predicción generada por IA, no un análisis jurídico ni una opinión sobre
+las empresas o el órgano de contratación.</p>
+</div>
+<h1
+id="e3-simulación-a-ciegas-cuatro-licitadores-ante-el-expediente-2024_0144-ayuntamiento-de-murcia">E3
+— Simulación «a ciegas»: cuatro licitadores ante el expediente 2024_0144
+(Ayuntamiento de Murcia)</h1>
+<p><strong>Servicio de vigilancia y seguridad privada en eventos en
+zonas verdes del municipio de Murcia</strong></p>
+<ul>
+<li>Fecha simulada del análisis: <strong>2 de diciembre de 2024</strong>
+(el contrato aún no se ha publicado).</li>
+<li>Fuentes usadas, y solo estas: PCAP (cuadro resumen + cláusulas 1–28
++ Anexos I y II, firmado el 28/11/2024) y PPT (apartados 1–5, firmado el
+12-13/11/2024), en texto extraído de PDF.</li>
+<li>Convenciones: «PCAP CR n» = cuadro resumen del PCAP, apartado n;
+«PCAP x.y» = cláusula del pliego; «PPT n» = apartado del pliego
+técnico.</li>
+<li>Todo lo que sigue es <strong>predicción</strong>, no hecho. En cada
+bloque separo <strong>[Texto]</strong> (lo que dice el pliego) de
+<strong>[Mercado]</strong> (lo que depende de cómo sea el sector y que
+no puedo comprobar con estos dos documentos).</li>
+</ul>
+<hr />
+<h2 id="ficha-del-contrato-y-cálculos-de-base">0. Ficha del contrato y
+cálculos de base</h2>
+<h3 id="datos-que-fija-el-pliego-texto">0.1 Datos que fija el pliego
+[Texto]</h3>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemento</th>
+<th>Contenido</th>
+<th>Cláusula</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Procedimiento</td>
+<td>Abierto simplificado <strong>reducido</strong> (sumario), art. 159.6
+LCSP; tramitación ordinaria</td>
+<td>PCAP CR 1; PCAP 2.3</td>
+</tr>
+<tr class="even">
+<td>Órgano de contratación</td>
+<td>Junta de Gobierno Local; sin mesa</td>
+<td>PCAP CR 1 y 7; PCAP 14.5</td>
+</tr>
+<tr class="odd">
+<td>PBL / VE</td>
+<td>59.999,98 € sin IVA (72.599,98 € con IVA); VE = PBL</td>
+<td>PCAP CR 3; PCAP 3.1 y 3.3</td>
+</tr>
+<tr class="even">
+<td>Desglose PBL</td>
+<td>Costes directos 49.920,94 €; indirectos 499,21 €; GG+BI 9.579,83
+€</td>
+<td>PCAP 3.1</td>
+</tr>
+<tr class="odd">
+<td>Precios/hora máximos (sin IVA)</td>
+<td>L-V diurna 19,05; L-V nocturna 20,95; SDF diurna 20,65; SDF nocturna
+22,55</td>
+<td>PCAP 3.1; PPT 5</td>
+</tr>
+<tr class="even">
+<td>Mezcla de horas para valorar</td>
+<td>60 % diurnas / 40 % nocturnas; 70 % laborables / 30 % festivas</td>
+<td>PCAP 3.1; PCAP 8</td>
+</tr>
+<tr class="odd">
+<td>Naturaleza del precio</td>
+<td>«El precio de adjudicación coincidirá con el de licitación»;
+presupuesto máximo, sin obligación de agotarlo</td>
+<td>PCAP 3.1</td>
+</tr>
+<tr class="even">
+<td>Horas previstas</td>
+<td>≈ 3.000 h/año: Primavera ≈ 400, Feria de septiembre ≈ 100,
+<strong>Navidad ≈ 2.500</strong></td>
+<td>PPT 2</td>
+</tr>
+<tr class="odd">
+<td>Duración</td>
+<td>12 meses desde el <strong>1 de diciembre de 2024</strong> o desde la
+aceptación de la adjudicación si es posterior; sin prórroga</td>
+<td>PCAP CR 5; PCAP 4.1</td>
+</tr>
+<tr class="even">
+<td>Revisión de precios</td>
+<td>No</td>
+<td>PCAP CR 3; PCAP 5</td>
+</tr>
+<tr class="odd">
+<td>Garantía definitiva</td>
+<td>No</td>
+<td>PCAP CR 6</td>
+</tr>
+<tr class="even">
+<td>Lotes</td>
+<td>No (justificado en PCAP 1.1)</td>
+<td>PCAP CR 2; PCAP 1.1</td>
+</tr>
+<tr class="odd">
+<td>Solvencia</td>
+<td>Volumen anual ≥ 59.999,98 €; servicios similares ≥ 41.999,99 € en el
+mejor año de los 3 últimos; empresas de &lt; 5 años: 2 trabajadores;
+alternativa: clasificación M-2-1. <strong>Exenta de
+acreditación</strong> en licitación (159.6.b)</td>
+<td>PCAP CR 8-9; PCAP 6.6; PCAP 7.1-7.3</td>
+</tr>
+<tr class="even">
+<td>Habilitación</td>
+<td>Inscripción en el Registro Nacional de Empresas de Seguridad Privada
+(o autonómico)</td>
+<td>PCAP 6.1</td>
+</tr>
+<tr class="odd">
+<td>Registro de licitadores</td>
+<td>ROLECE o registro de la CARM obligatorio (o solicitud presentada
+antes del fin de plazo)</td>
+<td>PCAP 6.6; PCAP 7.3</td>
+</tr>
+<tr class="even">
+<td>RC</td>
+<td>Póliza de 600.000 €</td>
+<td>PCAP CR 12; PCAP 12.3.9</td>
+</tr>
+<tr class="odd">
+<td>Subrogación</td>
+<td>No</td>
+<td>PCAP CR 14</td>
+</tr>
+<tr class="even">
+<td>Criterios</td>
+<td>100 % automáticos (ver 0.3)</td>
+<td>PCAP CR 10; PCAP 8</td>
+</tr>
+<tr class="odd">
+<td>Plazo de ofertas</td>
+<td>10 días hábiles desde la publicación</td>
+<td>PCAP 10</td>
+</tr>
+<tr class="even">
+<td>Preguntas</td>
+<td>5 días naturales desde la publicación; respuesta ≥ 6 días antes del
+fin de plazo</td>
+<td>PCAP 28</td>
+</tr>
+<tr class="odd">
+<td>Recursos</td>
+<td>Reposición potestativa o contencioso-administrativo (no hay recurso
+especial)</td>
+<td>PCAP CR 16; PCAP 26</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cálculos-propios">0.2 Cálculos propios</h3>
+<p><strong>a) Precio ponderado y horas que caben en el
+presupuesto.</strong> Supongo que la mezcla 60/40 y 70/30 se combina de
+forma independiente (el pliego no lo dice expresamente; ver
+preguntas):</p>
+<ul>
+<li>Pesos: L-V diurna 0,6 × 0,7 = <strong>0,42</strong>; L-V nocturna
+0,4 × 0,7 = <strong>0,28</strong>; SDF diurna 0,6 × 0,3 =
+<strong>0,18</strong>; SDF nocturna 0,4 × 0,3 =
+<strong>0,12</strong>.</li>
+<li>Precio ponderado máximo: 0,42 × 19,05 + 0,28 × 20,95 + 0,18 × 20,65
++ 0,12 × 22,55 = 8,001 + 5,866 + 3,717 + 2,706 = <strong>20,29
+€/h</strong>.</li>
+<li>3.000 h × 20,29 = <strong>60.870 €</strong> &gt; 59.999,98 €. El
+presupuesto alcanza para 59.999,98 / 20,29 ≈ <strong>2.957
+h</strong>.</li>
+<li>Comprobación con costes directos: coste directo ponderado = 0,42 ×
+15,85 + 0,28 × 17,43 + 0,18 × 17,18 + 0,12 × 18,76 = 16,881 €/h;
+49.920,94 / 16,881 ≈ <strong>2.957 h</strong>. El PBL se calculó, por
+tanto, para ~2.957 h, no para las 3.000 h del PPT 2 (diferencia: −43 h,
+−1,4 %). Es una incoherencia menor, pero real.</li>
+</ul>
+<p><strong>b) Margen que deja el pliego.</strong> El precio se construye
+así (PPT 5): salario convenio 1.393,64 € × 15 pagas + 162,10 € =
+21.066,70 € / 1.782 h = 11,82 €/h; × 1,3408 (Seguridad Social) = 15,85
+€/h; + 1 % de costes indirectos = 16,01 €/h; + 19 % (13 % GG + 6 % BI) =
+19,05 €/h.</p>
+<ul>
+<li>Coste ponderado con el 1 % de indirectos: 0,42 × 16,01 + 0,28 ×
+17,61 + 0,18 × 17,35 + 0,12 × 18,95 = <strong>17,05 €/h</strong>.</li>
+<li>Baja máxima antes de quedar por debajo del coste de convenio + 1 %:
+1 − 17,05 / 20,29 = <strong>15,96 %</strong>. Cualquier baja superior a
+~16 % implica vender por debajo del coste salarial que el propio pliego
+calcula, sin cubrir ni gastos generales.</li>
+<li>Comprobación del desglose del PCAP 3.1: 1 % de 49.920,94 = 499,21 €
+✓; 19 % de (49.920,94 + 499,21) = 19 % de 50.420,15 = 9.579,83 € ✓.</li>
+</ul>
+<p><strong>c) Coste real de los criterios no económicos
+(estimación).</strong></p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Criterio</th>
+<th>Puntos</th>
+<th>Coste estimado de cumplirlo</th>
+<th>Cálculo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>20 h nocturnas adicionales</td>
+<td>10</td>
+<td>419–451 €</td>
+<td>20 h × 20,95 (L-V noct.) = 419 €; 20 h × 22,55 (SDF noct.) = 451 €.
+Equivale a 20 / 2.957 = 0,7 % del volumen</td>
+</tr>
+<tr class="even">
+<td>Protocolo de acoso</td>
+<td>20</td>
+<td>≈ 0 € si ya existe; unos cientos si se encarga</td>
+<td>[Mercado]</td>
+</tr>
+<tr class="odd">
+<td>Curso PRL presencial 5 h a 5 trabajadores</td>
+<td>16</td>
+<td>≈ 400 € de horas de trabajo + formador</td>
+<td>5 trab. × 5 h × ~16 €/h ≈ 400 € + honorarios [Mercado]</td>
+</tr>
+<tr class="even">
+<td>Curso online de resolución de conflictos 5 h a 5 trabajadores</td>
+<td>15</td>
+<td>≈ 400 € + formador</td>
+<td>ídem</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>61</strong></td>
+<td><strong>≈ 1.500–2.500 €</strong></td>
+<td>≈ 2,5–4 % del PBL</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conclusión de base: <strong>61 de 100 puntos se compran por menos de
+lo que cuesta una baja del 4 %</strong>. El precio (39 puntos) será el
+único criterio que separe a los licitadores.</p>
+<h3 id="criterios-de-adjudicación-texto-pcap-8">0.3 Criterios de
+adjudicación [Texto, PCAP 8]</h3>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Criterio</th>
+<th>Puntos</th>
+<th>Cómo se otorga</th>
+<th>Cómo se acredita</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Oferta económica</td>
+<td>39</td>
+<td>Fórmula doble según dispersión (σ) de las bajas</td>
+<td>Anexo I (4 precios/hora)</td>
+</tr>
+<tr class="even">
+<td>Horas nocturnas adicionales</td>
+<td>10</td>
+<td>5 puntos por cada bolsa de 10 h, en el primer semestre</td>
+<td>Anexo I</td>
+</tr>
+<tr class="odd">
+<td>Protocolo de acoso laboral</td>
+<td>«Hasta 20»</td>
+<td>Anexo I: SÍ/NO</td>
+<td>PDF firmado anexo a la factura; implantación máx. en el primer
+trimestre</td>
+</tr>
+<tr class="even">
+<td>Curso PRL presencial</td>
+<td>«Hasta 16»</td>
+<td>Anexo I: SÍ/NO</td>
+<td>Certificados anexos a la factura</td>
+</tr>
+<tr class="odd">
+<td>Curso resolución de conflictos online</td>
+<td>«Hasta 15»</td>
+<td>Anexo I: SÍ/NO</td>
+<td>Certificados anexos a la factura</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Fórmula económica (PCAP 8):</strong> - Si σ &lt; 5 % del
+precio de licitación → POi = 39 × MO / Oi (proporcional inversa al
+importe), <strong>pero</strong> el mismo párrafo dice que se darán 0
+puntos a la oferta igual al importe de licitación. Las dos cosas son
+incompatibles: con MO/Oi, una oferta sin baja nunca obtiene 0. - Si σ ≥
+5 % → POi = 39 × BOi / BMO (proporcional a la baja). - La fórmula de σ
+no aparece en el texto extraído (era una imagen). Solo se dice que xi es
+«el importe de la baja ofertada».</p>
+<p>Simulación propia (PBL = 59.999,98 €; 5 % = 3.000 €; σ sobre las
+bajas en euros):</p>
+<div class="tbl"><table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bajas ofertadas</th>
+<th>σ poblacional</th>
+<th>σ muestral</th>
+<th>Fórmula aplicable</th>
+<th>Puntos con fórmula 1 (MO/Oi)</th>
+<th>Puntos con fórmula 2 (bajas)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3 % / 5 % / 8 %</td>
+<td>1.233 €</td>
+<td>1.510 €</td>
+<td>1</td>
+<td>36,99 / 37,77 / 39</td>
+<td>14,63 / 24,38 / 39</td>
+</tr>
+<tr class="even">
+<td>2 / 4 / 6 / 10 %</td>
+<td>1.775 €</td>
+<td>2.049 €</td>
+<td>1</td>
+<td>35,82 / 36,56 / 37,34 / 39</td>
+<td>7,8 / 15,6 / 23,4 / 39</td>
+</tr>
+<tr class="odd">
+<td>5 / 7 / 15 %</td>
+<td><strong>2.592 €</strong></td>
+<td><strong>3.175 €</strong></td>
+<td><strong>depende de cómo se calcule σ</strong></td>
+<td>34,89 / 35,65 / 39</td>
+<td>13,0 / 18,2 / 39</td>
+</tr>
+<tr class="even">
+<td>0 / 4 / 12 / 20 %</td>
+<td>4.609 €</td>
+<td>5.322 €</td>
+<td>2</td>
+<td>31,2 / 32,5 / 35,45 / 39</td>
+<td>0 / 7,8 / 23,4 / 39</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lectura: con ofertas agrupadas (lo más probable), se aplica la
+fórmula 1 y <strong>una baja 5 puntos mayor solo da ~2 puntos
+más</strong>. Con un outlier agresivo, salta la fórmula 2 y el precio
+pasa a decidirlo todo. El tercer escenario muestra que el cambio de
+fórmula puede depender de un detalle (σ poblacional o muestral) que el
+texto que tengo no fija.</p>
+<hr />
+<h2
+id="licitador-a-pyme-de-la-provincia-con-experiencia-y-poca-estructura-administrativa">1.
+Licitador A — Pyme de la provincia con experiencia y poca estructura
+administrativa</h2>
+<h3 id="se-presentaría-probablemente-sí.">¿Se presentaría?
+<strong>Probablemente sí.</strong></h3>
+<ul>
+<li>[Texto] El pliego está pensado para facilitarle la entrada:
+procedimiento sumario con una sola oferta en un único archivo (PCAP
+9.1), sin garantía definitiva (PCAP CR 6), sin mesa (PCAP CR 7),
+solvencia exenta de acreditar en licitación (PCAP 6.6, último párrafo) y
+umbral de volumen fijado expresamente «para favorecer la participación
+de las PYMES» (PCAP 7.2). Criterios 100 % automáticos (PCAP CR 10): no
+necesita redactar memoria técnica.</li>
+<li>[Texto] Plazos que le exigen tener los papeles al día: ROLECE o
+registro de la CARM obligatorio antes del fin de plazo (PCAP 6.6; PCAP
+7.3); requerimiento de documentación en 7 días hábiles (PCAP 12.3);
+aceptación en 3 días hábiles (PCAP 13.1) con penalidad del 3 % si falla
+(PCAP 12.4; PCAP 13.2).</li>
+<li>[Mercado] Su ventaja es la proximidad: Navidad concentra ~83 % de
+las horas (2.500 / 3.000, PPT 2) en un único punto (Plaza Circular).
+Para una empresa local, movilizar vigilantes con TIP en fechas festivas
+es más barato que para una nacional sin delegación en Murcia.</li>
+<li>[Mercado] Riesgo: el margen del 19 % sobre coste (PPT 5) y el 1 % de
+indirectos son ajustados. Si la pyme no tiene trabajadores ya en
+plantilla para cubrir los picos de diciembre, contratar para 4-5 semanas
+le sale caro.</li>
+</ul>
+<h3 id="preguntas-de-aclaración-que-haría">Preguntas de aclaración que
+haría</h3>
+<ol type="1">
+<li><strong>¿Cómo se calcula el «importe de la oferta» (Oi)?</strong> El
+Anexo I fija un precio total de 59.999,98 € y pide cuatro precios/hora
+(PCAP 3.1; PCAP 8; Anexo I). ¿Oi = precio ponderado × horas, con pesos
+0,42/0,28/0,18/0,12?</li>
+<li><strong>¿Desde cuándo se ejecuta?</strong> PCAP 4.1 fija el inicio
+el 1/12/2024, fecha ya pasada. ¿Las 2.500 h de Navidad (PPT 2) se
+refieren a la Navidad 2024-25 o a la 2025-26?</li>
+<li><strong>¿Qué perfil se exige?</strong> El PPT 2 habla de «vigilantes
+de seguridad y controladores acreditados» y el PPT 3 exige un
+«Certificado Profesional de Vigilancia y Seguridad Privada». ¿Basta con
+vigilantes con TIP? ¿Hay horas de controlador (auxiliar) y a qué precio,
+si el PCAP 3.1 y el Anexo I solo tienen precios de vigilante?</li>
+<li><strong>Intercomunicadores para el personal municipal</strong> (PPT
+3): ¿cuántos y durante cuánto tiempo? Es un coste que no aparece en el
+PBL (PCAP 3.1: indirectos del 1 %).</li>
+<li><strong>¿Con qué antelación se enviarán los partes de
+trabajo</strong> (PPT 3)? Una pyme tiene que planificar plantilla para
+Navidad.</li>
+</ol>
+<h3 id="requisitos-excluyentes-o-que-dan-ventaja">Requisitos excluyentes
+o que dan ventaja</h3>
+<ul>
+<li>Excluyente si no los tiene: inscripción en el registro de seguridad
+privada (PCAP 6.1); ROLECE/CARM (PCAP 6.6); RC de 600.000 € (PCAP
+12.3.9).</li>
+<li>[Mercado] Probablemente los cumple: el umbral de volumen (≈ 60.000
+€) y el de experiencia (≈ 42.000 € en el mejor año, PCAP 7.1.a) son
+bajos para cualquier empresa de seguridad en activo.</li>
+<li>Ventaja: no hay subrogación (PCAP CR 14), así que no hereda
+plantilla ajena; los criterios sociales son baratos de cumplir
+(0.2.c).</li>
+</ul>
+<h3 id="cómo-maximizaría-la-puntuación">Cómo maximizaría la
+puntuación</h3>
+<ul>
+<li><strong>Horas adicionales (10 puntos):</strong> ofertar 2 bolsas de
+10 h = 20 h nocturnas (PCAP 8). Una tercera bolsa no puntúa (máximo 10
+puntos).</li>
+<li><strong>Protocolo de acoso (20 puntos):</strong> marcar SÍ (Anexo I)
+y tenerlo firmado en PDF antes del primer trimestre (PCAP 8; PCAP
+14.5).</li>
+<li><strong>Curso PRL presencial (16 puntos) y curso online de
+conflictos (15 puntos):</strong> marcar SÍ; buscar un graduado en
+Relaciones Laborales como formador (PCAP 8). Puede reutilizar formación
+obligatoria que ya da.</li>
+<li><strong>Precio (39 puntos):</strong> baja moderada (≈ 4-8 %). Con la
+fórmula 1, pasar del 5 % al 10 % solo le da ~2 puntos (tabla 0.3) y le
+come la mitad del margen (0.2.b).</li>
+</ul>
+<hr />
+<h2
+id="licitador-b-empresa-grande-de-ámbito-nacional-decenas-de-licitaciones-al-año">2.
+Licitador B — Empresa grande de ámbito nacional, decenas de licitaciones
+al año</h2>
+<h3 id="se-presentaría-quizá-pero-con-poco-interés.">¿Se presentaría?
+<strong>Quizá, pero con poco interés.</strong></h3>
+<ul>
+<li>[Texto] Importe pequeño (59.999,98 €, PCAP 3.3), sin revisión de
+precios (PCAP 5), precio máximo no garantizado (PCAP 3.1: «no
+encontrándose ésta obligada a demandar una determinada cuantía de
+unidades»), sin prórroga (PCAP CR 5).</li>
+<li>[Mercado] Para una gran empresa, preparar la oferta cuesta poco: el
+Anexo I es una plantilla y ya tiene ROLECE, clasificación M-2 y RC. Se
+presentará si tiene delegación en Murcia y plantilla disponible en
+diciembre-enero. Si no, el coste de desplazar personal para picos
+festivos se come el margen.</li>
+<li>[Mercado] Puede usarlo para dar trabajo a vigilantes que tiene en
+otros contratos del municipio o de la región.</li>
+</ul>
+<h3 id="preguntas-de-aclaración-que-haría-1">Preguntas de aclaración que
+haría</h3>
+<ol type="1">
+<li>Las mismas sobre Oi y la fórmula: <strong>¿cuál es la fórmula de
+σ</strong> (poblacional o muestral), sobre qué base (con o sin IVA) y
+cómo se aplica con una sola oferta? ¿Cómo se concilia «0 puntos a la
+oferta igual al presupuesto» con POi = MaxP × MO/Oi (PCAP 8)?</li>
+<li><strong>¿Cómo se gradúan los «hasta 20/16/15 puntos»</strong> (PCAP
+8) si el Anexo I solo admite SÍ/NO? ¿Puntúa igual «disponer» que
+«implantar» el protocolo?</li>
+<li><strong>¿Se aplicará el ajuste proporcional del importe por
+retraso</strong> (PCAP 4.1)? ¿Con qué criterio, si el gasto se concentra
+en Navidad?</li>
+<li><strong>Imputación del gasto:</strong> PCAP 3.1 imputa todo a un
+«ejercicio 2025» que va del 1/12/2024 al 30/11/2025, mientras que el
+cuadro resumen habla de dos anualidades (2024 y 2025). ¿Qué pasa con las
+horas de Navidad 2025 si el contrato empieza en 2025?</li>
+<li><strong>Información sobre subrogación</strong> (art. 130 LCSP): el
+pliego dice «Subrogación: NO» (PCAP CR 14). ¿Hay un contratista saliente
+con personal afectado por la subrogación que prevé el convenio
+sectorial? [Mercado: depende del convenio y de si existe un contrato
+anterior; con estos pliegos no puedo saberlo.]</li>
+</ol>
+<h3 id="requisitos-excluyentes-o-que-dan-ventaja-1">Requisitos
+excluyentes o que dan ventaja</h3>
+<ul>
+<li>No hay nada excluyente para B. Ventaja: lo tiene todo ya (registro,
+ROLECE, clasificación M-2-1 como alternativa, PCAP 7.3). Si tiene ≥ 50
+trabajadores, ya debe tener plan de igualdad inscrito (PCAP 12.3.5), y
+su protocolo de acoso sale gratis.</li>
+<li>Desventaja relativa: le resta interés que no haya subrogación ni
+continuidad (sin prórroga). No hay economías de escala en un servicio de
+picos.</li>
+</ul>
+<h3 id="cómo-maximizaría-la-puntuación-1">Cómo maximizaría la
+puntuación</h3>
+<ul>
+<li>Igual que A en los 61 puntos no económicos (todo SÍ, 20 h).</li>
+<li><strong>Precio:</strong> B puede aplicar una baja algo mayor (≈ 6-10
+%) si absorbe estructura en otros contratos. [Mercado] Las grandes
+suelen ajustarse al coste de convenio en contratos pequeños o no se
+presentan.</li>
+<li>Táctica de precios desiguales: ver C.</li>
+</ul>
+<hr />
+<h2
+id="licitador-c-busca-la-puntuación-máxima-con-el-mínimo-compromiso-real">3.
+Licitador C — Busca la puntuación máxima con el mínimo compromiso
+real</h2>
+<h3 id="se-presentaría-sí-el-pliego-está-casi-hecho-a-su-medida.">¿Se
+presentaría? <strong>Sí: el pliego está casi hecho a su
+medida.</strong></h3>
+<ul>
+<li>[Texto] Ningún criterio exige compromiso verificable en la fase de
+licitación. Todo se marca SÍ/NO en el Anexo I y se acredita
+<strong>después</strong>, «anexo a la factura» (PCAP 8; PCAP 14.5).</li>
+<li>[Texto] El incumplimiento de lo ofertado es muy grave (PCAP 19.1,
+muy graves 2) y obligación esencial (PCAP 18.a): penalidad del 5-10 %
+del importe de adjudicación (PCAP 19.2), es decir, 3.000-6.000 €. Como
+cumplir cuesta ~1.500-2.500 € (0.2.c), <strong>lo racional es cumplir de
+la forma más barata posible, no dejar de cumplir.</strong></li>
+</ul>
+<h3
+id="preguntas-de-aclaración-que-haría-para-fijar-el-mínimo">Preguntas de
+aclaración que haría (para fijar el mínimo)</h3>
+<ol type="1">
+<li>¿El curso PRL de 5 h puede ser parte de la <strong>formación
+obligatoria</strong> en PRL (art. 19 LPRL) que la empresa debe dar en
+cualquier caso? ¿Puede repetirse para los mismos 5 trabajadores en ambos
+cursos?</li>
+<li>¿Basta con un protocolo genérico de grupo? ¿Puntúa igual «disponer»
+de él que «implantarlo»?</li>
+<li>¿Las 20 h nocturnas adicionales se pagan o son gratuitas? ¿Qué
+precio/hora se usa para ellas (laborable o festiva)? ¿Qué pasa si en el
+primer semestre no hay eventos nocturnos donde aplicarlas?</li>
+<li>¿La mezcla 42/28/18/12 es solo «a efectos de valoración» o vincula a
+la facturación?</li>
+</ol>
+<h3 id="requisitos-o-criterios-que-le-dan-ventaja">Requisitos o
+criterios que le dan ventaja</h3>
+<ul>
+<li><strong>61 puntos asegurados por ~2.000 €</strong> (0.2.c).</li>
+<li><strong>Desequilibrio entre los cuatro precios.</strong> El precio
+se valora con pesos fijos (L-V diurna pesa 0,42 y SDF nocturna solo
+0,12; PCAP 8), pero se factura por horas reales. [Mercado] En Navidad (≈
+83 % de las horas), la vigilancia nocturna de un árbol y sus estructuras
+en plaza pública probablemente pesa más en noches y festivos que el 40 %
+/ 30 % supuesto. Estrategia de C: <strong>bajar mucho el precio L-V
+diurno</strong> (el que más puntúa y quizá menos se use) <strong>y
+mantener el SDF nocturno en el máximo</strong> de 22,55 €. Ejemplo: L-V
+diurna 17,00 (−10,8 %), el resto al máximo → precio ponderado = 0,42 ×
+17,00 + 5,866 + 3,717 + 2,706 = 19,43 €/h (−4,2 %). Puntúa como una baja
+del 4,2 %, pero su facturación real baja mucho menos si la mezcla real
+tiene menos horas L-V diurnas.</li>
+<li>[Texto] Ninguna cláusula prohíbe esta asimetría ni la somete a
+anormalidad por partidas: la anormalidad se mide sobre el «precio»
+global (PCAP 8, «Ofertas anormalmente bajas»).</li>
+</ul>
+<h3 id="cómo-maximizaría-cada-criterio">Cómo maximizaría cada
+criterio</h3>
+<ul>
+<li>Horas: 20 exactas, colocadas en un evento nocturno del primer
+semestre que ya vaya a tener cobertura (Fiestas de Primavera, PPT 2),
+con el mínimo coste incremental.</li>
+<li>Protocolo: plantilla estándar firmada (PCAP 8).</li>
+<li>Cursos: un mismo formador graduado en RRLL; presencial de 5 h +
+online de 5 h para los mismos 5 trabajadores, dentro del primer
+trimestre (PCAP 8).</li>
+<li>Precio: desequilibrio descrito más arriba, con una baja ponderada
+pequeña (≈ 3-6 %) para no alterar σ y que se aplique la fórmula 1, que
+comprime diferencias.</li>
+</ul>
+<hr />
+<h2 id="licitador-d-competidor-que-estudia-recurrir-los-pliegos">4.
+Licitador D — Competidor que estudia recurrir los pliegos</h2>
+<h3
+id="recurriría-probablemente-no-y-si-lo-hace-no-detendría-el-procedimiento.">¿Recurriría?
+<strong>Probablemente no; y si lo hace, no detendría el
+procedimiento.</strong></h3>
+<ul>
+<li>[Texto] Con un VE de 59.999,98 €, no cabe recurso especial en
+materia de contratación (art. 44.1 LCSP: para servicios, VE &gt; 100.000
+€). Las vías son el recurso potestativo de reposición o el
+contencioso-administrativo directo ante los Juzgados de Murcia (PCAP CR
+16; PCAP 26). Ninguna suspende automáticamente.</li>
+<li>[Mercado] Litigar un contrato de 60.000 € con un margen del 6 % de
+beneficio industrial (PPT 5) no compensa. Lo racional es presentar
+preguntas (PCAP 28) y licitar.</li>
+</ul>
+<h3
+id="cláusulas-que-impugnaría-y-con-qué-argumento-de-más-a-menos-sólido">Cláusulas
+que impugnaría y con qué argumento (de más a menos sólido)</h3>
+<ol type="1">
+<li><p><strong>Fórmula económica incoherente e incompleta (PCAP
+8).</strong></p>
+<ul>
+<li>Contradicción interna: «0 puntos a las ofertas iguales al importe de
+licitación» frente a POi = MaxP × MO/Oi, que da puntos a una oferta sin
+baja (en la tabla 0.3, 31,2 puntos).</li>
+<li>Falta la fórmula de σ y su base, y el resultado puede depender de
+ella (escenario 3 de 0.3).</li>
+<li>La fórmula 1 neutraliza el precio cuando las ofertas están
+agrupadas.</li>
+<li>Argumento: falta de transparencia y seguridad jurídica de los
+criterios (arts. 1, 132, 145 y 146 LCSP). Los licitadores no pueden
+saber cómo se puntuará su oferta.</li>
+</ul></li>
+<li><p><strong>Criterios sociales que premian el cumplimiento de
+obligaciones legales (PCAP 8).</strong></p>
+<ul>
+<li>51 puntos (20 + 16 + 15) se dan por tener un protocolo de acoso y
+formación en PRL. [Texto/Derecho] El protocolo frente al acoso sexual y
+por razón de sexo es obligatorio para las empresas (LO 3/2007, art. 48),
+y la formación en PRL también (art. 19 LPRL). El propio PPT 4 ya impone
+la igualdad como obligación.</li>
+<li>Argumento: los criterios deben aportar una mejor relación
+calidad-precio vinculada al objeto (art. 145.1, 145.5 y 145.6 LCSP).
+Premiar lo que la ley ya exige no discrimina entre ofertas y
+desnaturaliza la ponderación del precio (solo 39 %).</li>
+<li>La exigencia de que el formador tenga el título de «graduado en
+Relaciones Laborales» parece arbitraria para impartir PRL o resolución
+de conflictos. Encaja mal con la proporcionalidad (art. 145.5.b)
+LCSP).</li>
+</ul></li>
+<li><p><strong>Desproporción del criterio de horas adicionales (PCAP
+8).</strong> 10 puntos por 20 h (≈ 0,7 % del volumen, ≈ 420-450 €),
+frente a 39 puntos por todo el precio. Argumento: falta de
+proporcionalidad y de relación con la calidad del servicio (art. 145.5
+LCSP).</p></li>
+<li><p><strong>Fecha de inicio imposible y anualidades incoherentes
+(PCAP 4.1; PCAP 3.1; PCAP CR 3 y 5).</strong></p>
+<ul>
+<li>Inicio el 1/12/2024, que ya ha pasado al publicarse.</li>
+<li>El presupuesto se imputa a un «ejercicio 2025» de diciembre a
+noviembre.</li>
+<li>El ajuste proporcional por retraso (PCAP 4.1) no tiene en cuenta que
+el 83 % de las horas son estacionales.</li>
+<li>Argumento: indeterminación del objeto en el tiempo y del precio
+(arts. 99, 100 y 102 LCSP), con riesgo para el cálculo de la
+oferta.</li>
+</ul></li>
+<li><p><strong>Valor estimado ajustado al céntimo al umbral del
+procedimiento sumario (PCAP 2.3; PCAP 3.3).</strong></p>
+<ul>
+<li>El VE de 59.999,98 € queda 2 céntimos por debajo de los 60.000 € del
+art. 159.6 LCSP para servicios.</li>
+<li>El PPT 2 prevé 3.000 h, que al precio ponderado son 60.870 €
+(0.2.a).</li>
+<li>Además, el PCAP 15 admite hasta un 10 % más de unidades sin que
+cuente como modificación (art. 309.1 LCSP).</li>
+<li>Argumento discutible: si el VE debiera reflejar las 3.000 h o ese
+margen del 10 %, superaría los 60.000 € y el procedimiento sumario no
+sería el adecuado (art. 101 LCSP). Es un argumento de <strong>fuerza
+baja-media</strong>: la consideración del 10 % del art. 309 en el VE es
+discutida, y el cálculo de horas «alrededor de 3.000» es
+aproximado.</li>
+</ul></li>
+<li><p><strong>Insuficiencia del presupuesto (PPT 5; PCAP
+3.1).</strong></p>
+<ul>
+<li>Costes indirectos del 1 % para seguros, PRL, uniformes,
+intercomunicadores para el personal municipal (PPT 3), coordinador (PCAP
+17.3) y aval.</li>
+<li>[Mercado] Pueden faltar pluses extrasalariales del convenio
+sectorial (transporte, vestuario) que el cálculo del PPT 5 no
+recoge.</li>
+<li>Argumento: el precio no se ajusta al mercado (arts. 100.2 y 102.3
+LCSP). Fuerza media, que depende de que se acredite el contenido del
+convenio, que no tengo.</li>
+</ul></li>
+<li><p><strong>Ausencia de información sobre subrogación (PCAP CR
+14).</strong> Solo sería relevante si existe un contratista saliente con
+personal subrogable por convenio (art. 130 LCSP). [Mercado] No consta en
+estos pliegos.</p></li>
+</ol>
+<hr />
+<h2 id="predicciones-verificables">5. Predicciones verificables</h2>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Predicción</th>
+<th>Confianza</th>
+<th>Por qué</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>3-6 ofertas</strong> (valor central: 4). Mayoría de empresas
+de seguridad regionales o de provincias limítrofes; 1-2 de ámbito
+nacional con delegación en Murcia. Ninguna UTE.</td>
+<td>Media</td>
+<td>[Texto] Barreras bajas (PCAP 6.6, 7.2, CR 6-7), plazo corto y en
+diciembre (PCAP 10), importe pequeño. [Mercado] Sector con bastantes
+empresas habilitadas en la región; desconozco cuántas están en
+ROLECE.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Todos o casi todos los licitadores obtendrán los 61 puntos
+no económicos</strong> (10 + 20 + 16 + 15). Como mucho, una oferta
+pierde alguno por error en el Anexo I.</td>
+<td>Alta</td>
+<td>[Texto] Criterios SÍ/NO, coste ≈ 2.000 € frente a 61 puntos (0.2.c),
+acreditación posterior (PCAP 8; 14.5).</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Baja media ponderada del 4-9 %</strong> sobre 20,29 €/h. La
+mejor oferta, en torno al 8-12 %; ninguna por encima del 16 %. Es
+posible que alguna ofrezca precios desiguales entre las cuatro
+franjas.</td>
+<td>Media</td>
+<td>[Texto] Margen GG+BI del 19 % y coste de convenio + 1 % = 17,05 €/h
+→ baja máxima sostenible ≈ 16 % (0.2.b). La fórmula 1 premia poco la
+baja adicional. [Mercado] Sector intensivo en mano de obra y con
+convenio.</td>
+</tr>
+<tr class="even">
+<td>3-bis</td>
+<td><strong>Se aplicará la fórmula 1 (σ &lt; 5 %)</strong> y la
+diferencia de puntos de precio entre primera y última será de ≈ 2-5
+puntos.</td>
+<td>Media-baja</td>
+<td>Ofertas previsiblemente agrupadas (0.3); depende de un outlier y de
+cómo se calcule σ.</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td><strong>Habrá al menos 1 pregunta publicada</strong> (rango 0-3):
+sobre cómo se calcula Oi o la mezcla de horas, sobre la fecha de inicio
+y la Navidad 2024, o sobre «vigilantes/controladores» y el certificado
+del PPT 3.</td>
+<td>Media-baja</td>
+<td>[Texto] Ambigüedades reales (PCAP 4.1, 8; PPT 2-3). [Mercado] En
+contratos municipales pequeños muchas empresas no preguntan; el plazo es
+solo de 5 días naturales (PCAP 28).</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td><strong>Nadie recurrirá los pliegos ni la
+adjudicación.</strong></td>
+<td>Alta</td>
+<td>[Texto] No cabe recurso especial (VE &lt; 100.000 €; PCAP 26). Solo
+reposición/contencioso, sin suspensión automática. [Mercado] Litigar no
+compensa económicamente.</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td><strong>Ninguna oferta incursa en presunción de
+anormalidad</strong>, o como mucho una.</td>
+<td>Media</td>
+<td>[Texto] Con 3 o más ofertas, el umbral es &gt; 10 % por debajo de la
+media de precios, o &gt; 5 % con &gt; 20 % más puntos en el resto de
+criterios (PCAP 8). Como todos tendrán 61 puntos, la segunda vía no se
+activará, y bajas agrupadas del 4-9 % no se separan un 10 % de la media.
+Si hay solo 1-2 ofertas, los umbrales cambian (25 % / 15 %).</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td><strong>El contrato NO empezará el 1/12/2024.</strong> Inicio
+probable entre mediados de enero y febrero de 2025. La Navidad 2024-25
+(≈ 2.500 h) quedará fuera de este contrato y se cubrirá por otra vía
+(contrato anterior, contrato menor o similar, cosa que no puedo saber).
+Las horas se consumirán sobre todo en la <strong>Navidad
+2025-26</strong>, dentro de los 12 meses contados desde la aceptación
+(PCAP 4.1).</td>
+<td>Alta (sin inicio el 1/12) / Media (fecha y consumo)</td>
+<td>Cálculo: publicación hipotética el 3-5/12 + 10 días hábiles (con el
+festivo del 6/12) → fin de plazo ≈ 18-20/12; valoración, requerimiento
+de 7 días hábiles (PCAP 12.3), adjudicación por la Junta de Gobierno,
+aceptación en 3 días hábiles (PCAP 13.1), con Navidad y Reyes por medio
+→ no antes de mediados de enero.</td>
+</tr>
+<tr class="odd">
+<td>7-bis</td>
+<td><strong>Habrá reajuste de anualidades</strong> (PCAP 4.1), y gran
+parte del gasto se desplazará al ejercicio 2026 (Navidad 2025-26; la
+mensualidad de diciembre se imputa al ejercicio siguiente, PCAP 3.1). Es
+posible que se aplique un «ajuste proporcional» del importe por retraso
+(PCAP 4.1) mal calibrado, que no tenga en cuenta la estacionalidad.</td>
+<td>Media (reajuste) / Baja (ajuste proporcional)</td>
+<td>Incoherencia entre anualidades e inicio real.</td>
+</tr>
+<tr class="even">
+<td>8a</td>
+<td><strong>Adjudicación a una empresa regional/provincial</strong>
+antes que a una gran nacional.</td>
+<td>Media-baja</td>
+<td>[Mercado] Ventaja logística en picos festivos; precio decidirá con
+pocas diferencias.</td>
+</tr>
+<tr class="odd">
+<td>8b</td>
+<td><strong>Gasto real final del contrato &lt; 100 % del PBL</strong>
+(estimación: 80-100 %).</td>
+<td>Baja-media</td>
+<td>[Texto] Presupuesto máximo no vinculante (PCAP 3.1). Con bajas del
+4-9 %, el mismo dinero compra 3.100-3.250 h frente a unas 3.000
+previstas (2.957 / (1 − baja)). Si la demanda real se queda en ~3.000 h,
+sobrará crédito.</td>
+</tr>
+<tr class="even">
+<td>8c</td>
+<td><strong>No habrá empate</strong> que obligue a aplicar los criterios
+de desempate (PCAP 8). Si lo hay, será porque dos ofertas presentan los
+precios máximos sin baja.</td>
+<td>Media</td>
+<td>Todos empatan en 61 puntos, pero los cuatro precios con céntimos
+difícilmente coinciden.</td>
+</tr>
+<tr class="odd">
+<td>8d</td>
+<td><strong>No habrá modificación ni ampliación del 10 %</strong> (PCAP
+15) en el primer año.</td>
+<td>Baja-media</td>
+<td>Las bajas ya generan holgura de horas (8b).</td>
+</tr>
+<tr class="even">
+<td>8e</td>
+<td><strong>Se volverá a licitar</strong> un contrato similar para el
+año siguiente (no hay prórroga, PCAP CR 5) y probablemente con los
+mismos criterios.</td>
+<td>Media</td>
+<td>Patrón de pliego tipo municipal (Anexos I-II genéricos).</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="registro-honesto">6. Registro honesto</h2>
+<h3 id="partes-de-los-pliegos-que-no-pude-leer-bien">Partes de los
+pliegos que no pude leer bien</h3>
+<ul>
+<li><strong>Fórmula de la desviación típica (PCAP 8):</strong> no
+aparece en el texto (era imagen). Solo queda la definición de N, xi y x̄.
+No sé si es poblacional o muestral, y eso puede cambiar la fórmula de
+puntuación aplicable (tabla 0.3).</li>
+<li><strong>Fórmulas de puntuación (PCAP 8):</strong> extraídas
+desordenadas («POi= MaxP x / MO / Oi»; «( PBL Oi) / BOi»). Las he
+reconstruido como MO/Oi y BOi/BMO, que es la lectura coherente con las
+definiciones.</li>
+<li><strong>Cuadro resumen (PCAP CR 1-16):</strong> tabla desmontada en
+columnas sueltas. He deducido que el órgano es la Junta de Gobierno
+Local por el PCAP 14.5. El apartado 16 («Recursos: Reposición») queda
+cortado.</li>
+<li><strong>Anexo I:</strong> las casillas SÍ/NO y la tabla de
+subcontratación están desordenadas. Entiendo que los tres criterios
+sociales son binarios.</li>
+<li><strong>Numeración defectuosa del propio PCAP:</strong> dos 7.2, dos
+14.4. El Anexo II enumera documentos 12-14 (declaración sobre menores,
+ubicación de servidores, cumplimiento de normativa) que no figuran en la
+lista de 11 puntos de la cláusula 12.3, y numera como 9 la «adscripción
+de medios» y como 10 el certificado de RC, cuando en la 12.3 la RC es el
+9 y la UTE el 10. No es un problema de extracción, sino una incoherencia
+del documento (o de la plantilla).</li>
+<li><strong>PCAP CR 15</strong> («Sí, en los términos del artículo 215
+LCSP/No: tareas críticas»): parece una plantilla sin depurar. No sé qué
+tareas se consideran críticas.</li>
+<li><strong>PCAP CR 3</strong> dice «Anualidades: 2 (2024, 2025)», pero
+la cláusula 3.1 imputa todo a un único «ejercicio 2025». No he podido
+resolver la contradicción con el texto.</li>
+<li>PPT: texto limpio. La única rotura es una enumeración de puntos sin
+contenido en el PPT 4 («•••»), que parece de maquetación.</li>
+</ul>
+<h3
+id="supuestos-de-mercado-que-he-hecho-no-comprobables-con-estos-pliegos">Supuestos
+de mercado que he hecho (no comprobables con estos pliegos)</h3>
+<ul>
+<li>La mezcla 60/40 y 70/30 se combina de forma independiente (pesos
+0,42/0,28/0,18/0,12). El pliego no lo dice explícitamente.</li>
+<li>σ se calcula sobre las bajas en euros respecto del PBL sin IVA.</li>
+<li>Coste de formación y de protocolo: estimaciones genéricas (≈ 16 €/h
+de coste salarial, honorarios de formador modestos).</li>
+<li>Hay varias empresas de seguridad habilitadas con implantación en la
+Región de Murcia y en ROLECE. No he verificado cuántas.</li>
+<li>Composición real de las horas de Navidad (más noches y festivos que
+la media supuesta): hipótesis sobre el tipo de servicio (vigilancia de
+un árbol e infraestructura en plaza pública), no un dato.</li>
+<li>El convenio sectorial puede incluir pluses extrasalariales
+(transporte, vestuario) que el cálculo del PPT 5 no recoge, y puede
+prever subrogación. Sin el convenio delante, lo dejo como
+hipótesis.</li>
+<li>Calendario: publicación hipotética el 3-5/12/2024 y festivos
+nacionales del 6 y 25 de diciembre y del 1 y 6 de enero. No sé si el
+9/12/2024 fue festivo en Murcia; altera el cálculo en un día.</li>
+<li>Comportamiento de los licitadores (preguntar poco, no recurrir
+contratos pequeños): regularidades generales del mercado de contratación
+local, no datos de este expediente.</li>
+</ul>
+<h3 id="cumplimiento-de-las-reglas-de-la-prueba">Cumplimiento de las
+reglas de la prueba</h3>
+<ul>
+<li>Solo he abierto los dos ficheros indicados (además de una copia
+limpia del PCAP sin cabeceras repetidas, generada a partir del mismo
+fichero para leerlo entero).</li>
+<li>No he buscado en internet ni consultado la Plataforma. <strong>No he
+visto ninguna información sobre el resultado real</strong> de esta
+licitación ni de ediciones posteriores.</li>
+<li>Las referencias normativas (arts. 44, 101, 130, 145, 159.6, 309
+LCSP; art. 48 LO 3/2007; art. 19 LPRL) son de conocimiento general y no
+las he verificado en la fuente durante esta prueba.</li>
+</ul>
+
+<footer>Anexo de la serie HARDMAN. Pliegos: Plataforma de Contratación del Sector Público, expte. 2024_0144.</footer>
+</body></html>
